@@ -1,0 +1,315 @@
+/* css Zen Garden default style v1.02 */
+/* css released under Creative Commons License - http://creativecommons.org/licenses/by-nc-sa/1.0/  */
+
+/* This file based on 'Tranquille' by Dave Shea */
+/* You may use this file as a foundation for any new work, but you may find it easier to start from scratch. */
+/* Not all elements are defined in this file, so you'll most likely want to refer to the xhtml as well. */
+
+/* Your images should be linked as if the CSS file sits in the same folder as the images. ie. no paths. */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    color:white;
+    line-height:1.6;
+    background-image:
+        linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+        url("d4c6b73a549afb7982f0f6f0008a8190.jpg");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+.page-wrapper{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+.intro header{
+    height:350px;
+    background-image:
+        linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+        url("water.png");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.intro h1{
+    font-size:3rem;
+    letter-spacing:3px;
+    animation: shadowGlow 4s infinite ease-in-out;
+}
+
+@keyframes shadowGlow{
+    0%{
+        text-shadow:0 0 5px #fff,0 0 10px #38bdf8,0 0 20px #38bdf8;
+    }
+    50%{
+        text-shadow:0 0 20px #fff,0 0 35px #22c55e,0 0 50px #22c55e;
+    }
+    100%{
+        text-shadow:0 0 5px #fff,0 0 10px #38bdf8,0 0 20px #38bdf8;
+    }
+}
+
+.intro h2{
+    color:#d1fae5;
+}
+
+a{
+    color:#7dd3fc;
+    text-decoration:none;
+}
+
+a:hover{
+    color:white;
+}
+
+.main{
+    width:70%;
+    float:left;
+}
+
+.sidebar{
+    width:28%;
+    float:right;
+}
+
+.sidebar .wrapper{
+    background:rgba(0,0,0,0.7);
+    padding:20px;
+    border-radius:12px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar li{
+    margin:10px 0;
+}
+
+.summary,
+.preamble,
+.explanation,
+.participation,
+.benefits,
+.requirements,
+.design-selection,
+.design-archives,
+.zen-resources{
+    background:rgba(0,0,0,0.75);
+    margin:20px 0;
+    padding:25px;
+    border-radius:12px;
+    animation: boxGlow 3s ease-in-out infinite;
+}
+
+@keyframes boxGlow{
+    0%{
+        box-shadow:0 0 8px #38bdf8,0 0 15px #38bdf8;
+    }
+    50%{
+        box-shadow:0 0 20px #22c55e,0 0 35px #22c55e;
+    }
+    100%{
+        box-shadow:0 0 8px #38bdf8,0 0 15px #38bdf8;
+    }
+}
+
+.summary:hover,
+.preamble:hover,
+.explanation:hover,
+.participation:hover,
+.benefits:hover,
+.requirements:hover,
+.design-selection:hover,
+.design-archives:hover,
+.zen-resources:hover{
+    transform:translateY(-5px);
+    transition:0.3s;
+}
+
+h3{
+    color:#86efac;
+    margin-bottom:10px;
+}
+
+.design-selection h3,
+.design-archives h3,
+.zen-resources h3{
+    position:relative;
+    height:70px;
+    text-indent:-9999px;
+    overflow:hidden;
+    margin-bottom:15px;
+}
+
+.design-selection h3::after{
+    content:"";
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    width:220px;
+    height:60px;
+    background:url("select.png") center/contain no-repeat;
+    filter:drop-shadow(0 0 10px #38bdf8);
+}
+
+.design-archives h3::after{
+    content:"";
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    width:220px;
+    height:60px;
+    background:url("archive.png") center/contain no-repeat;
+    filter:drop-shadow(0 0 10px #22c55e);
+}
+
+.zen-resources h3::after{
+    content:"";
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    width:220px;
+    height:60px;
+    background:url("resources.png") center/contain no-repeat;
+    filter:drop-shadow(0 0 10px #38bdf8);
+}
+
+#zen-preamble h3,
+#zen-explanation h3,
+#zen-participation h3,
+#zen-benefits h3,
+#zen-requirements h3{
+    position: relative;
+    text-indent: -9999px;
+    height:70px;
+    overflow:hidden;
+    margin-bottom:20px;
+}
+
+#zen-preamble h3::after{
+    content:"";
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    width:220px;
+    height:60px;
+    background:url("enlightenment.png") center/contain no-repeat;
+    filter:drop-shadow(0 0 10px #38bdf8);
+}
+
+#zen-explanation h3::after{
+    content:"";
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    width:220px;
+    height:60px;
+    background:url("about.png") center/contain no-repeat;
+    filter:drop-shadow(0 0 10px #22c55e);
+}
+
+#zen-participation h3::after{
+    content:"";
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    width:220px;
+    height:60px;
+    background:url("participation.png") center/contain no-repeat;
+    filter:drop-shadow(0 0 10px #38bdf8);
+}
+
+#zen-benefits h3::after{
+    content:"";
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    width:220px;
+    height:60px;
+    background:url("benefits.png") center/contain no-repeat;
+    filter:drop-shadow(0 0 10px #22c55e);
+}
+
+#zen-requirements h3::after{
+    content:"";
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    width:220px;
+    height:60px;
+    background:url("requirements.png") center/contain no-repeat;
+    filter:drop-shadow(0 0 10px #38bdf8);
+}
+
+footer{
+    clear:both;
+    text-align:center;
+    padding:30px;
+}
+
+footer a{
+    margin:0 8px;
+    padding:8px 12px;
+    background:rgba(255,255,255,0.1);
+    border-radius:8px;
+    display:inline-block;
+    animation: footerGlow 3s infinite ease-in-out;
+}
+
+@keyframes footerGlow{
+    0%{ box-shadow:0 0 5px #38bdf8,0 0 10px #38bdf8; }
+    50%{ box-shadow:0 0 15px #22c55e,0 0 30px #22c55e; }
+    100%{ box-shadow:0 0 5px #38bdf8,0 0 10px #38bdf8; }
+}
+
+footer a:hover{
+    box-shadow:0 0 20px #fff,0 0 40px #38bdf8;
+}
+
+footer a::before{
+    content:"";
+    display:inline-block;
+    width:16px;
+    height:16px;
+    margin-right:6px;
+    background:url("bullet.png") center/contain no-repeat;
+}
+
+@media(max-width:900px){
+    .main,
+    .sidebar{
+        width:100%;
+        float:none;
+    }
+
+    .intro header{
+        height:250px;
+    }
+
+    .intro h1{
+        font-size:2rem;
+    }
+}
